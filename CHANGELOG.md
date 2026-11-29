@@ -2,6 +2,20 @@
 
 All notable changes to this project will be documented in this file. See [commit-and-tag-version](https://github.com/absolute-version/commit-and-tag-version) for commit guidelines.
 
+## [1.4.0](https://github.com/KristjanESPERANTO/MMM-EasyPix/compare/v1.3.0...v1.4.0) (2026-11-29)
+
+### Added
+
+* **config:** add module config schema ([fea0897](https://github.com/KristjanESPERANTO/MMM-EasyPix/commit/fea0897dccbb5a1bcfa4c291fe763c6198382e1d))
+
+### Chores
+
+* update devDependencies ([d3bdd6b](https://github.com/KristjanESPERANTO/MMM-EasyPix/commit/d3bdd6ba5bc073ddad1d7e41812ae7fd9260f6d0))
+
+### Tests
+
+* add validation for cache-busting with malformed external URLs ([afe0236](https://github.com/KristjanESPERANTO/MMM-EasyPix/commit/afe023697962a670fdc5667b4abfd088eb3dcc14))
+
 ## [1.3.0](https://github.com/KristjanESPERANTO/MMM-EasyPix/compare/v1.2.0...v1.3.0) (2026-09-12)
 
 ### Added
