@@ -1,0 +1,33 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "picName": {
+      "type": "string",
+      "default": "face.gif",
+      "description": "Picture filename in the pix directory or a direct image URL"
+    },
+    "maxWidth": {
+      "type": "string",
+      "default": "100%",
+      "description": "Maximum image width as a CSS value"
+    },
+    "updateInterval": {
+      "type": "integer",
+      "minimum": 0,
+      "default": 1800000,
+      "description": "Interval in milliseconds at which the image is refreshed"
+    },
+    "animationSpeed": {
+      "type": "integer",
+      "minimum": 0,
+      "default": 3000,
+      "description": "DOM update animation speed in milliseconds"
+    },
+    "cacheBuster": {
+      "type": "boolean",
+      "default": false,
+      "description": "Add a changing query parameter to external image URLs"
+    }
+  }
+}
